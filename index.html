@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Unblock Puzzle</title>
+  <style>
+    :root {
+      --bg: #f3ead2;
+      --panel: #d1ab70;
+      --panel-border: #74431b;
+      --text: #3e220c;
+      --accent: #f4cf61;
+      --muted: #8e5d2b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Avenir Next", "Helvetica Neue", sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at 12% 22%, rgba(222, 206, 144, 0.35), transparent 24%),
+        radial-gradient(circle at 84% 74%, rgba(230, 196, 165, 0.22), transparent 28%),
+        linear-gradient(90deg, rgba(255,255,255,0.14) 0, rgba(255,255,255,0.14) 6%, transparent 6%, transparent 20%, rgba(255,255,255,0.08) 20%, rgba(255,255,255,0.08) 26%, transparent 26%, transparent 100%),
+        var(--bg);
+    }
+    .wrap {
+      width: min(980px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 48px 0 72px;
+    }
+    .hero {
+      background: var(--panel);
+      border: 8px solid var(--panel-border);
+      border-radius: 34px;
+      padding: 40px 28px 36px;
+      box-shadow: 0 12px 28px rgba(60, 32, 10, 0.12);
+    }
+    .eyebrow {
+      margin: 0;
+      text-align: center;
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--muted);
+      letter-spacing: 0.02em;
+    }
+    h1 {
+      margin: 18px 0 14px;
+      text-align: center;
+      font-size: clamp(42px, 7vw, 74px);
+      line-height: 0.95;
+      letter-spacing: 0.02em;
+    }
+    .subtitle {
+      margin: 0;
+      text-align: center;
+      font-size: clamp(24px, 3vw, 36px);
+      font-weight: 800;
+    }
+    .summary {
+      width: min(760px, 100%);
+      margin: 28px auto 0;
+      text-align: center;
+      font-size: 18px;
+      line-height: 1.7;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 18px;
+      margin-top: 30px;
+    }
+    .card {
+      background: rgba(255, 247, 224, 0.46);
+      border: 3px solid rgba(116, 67, 27, 0.4);
+      border-radius: 24px;
+      padding: 20px;
+    }
+    .card h2 {
+      margin: 0 0 10px;
+      font-size: 24px;
+    }
+    .card p, .card li {
+      font-size: 16px;
+      line-height: 1.6;
+    }
+    ul {
+      margin: 0;
+      padding-left: 18px;
+    }
+    .footer {
+      margin-top: 24px;
+      text-align: center;
+      font-size: 15px;
+      color: var(--muted);
+    }
+    a {
+      color: var(--text);
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="hero">
+      <p class="eyebrow">Classic sliding block puzzle</p>
+      <h1>UNBLOCK<br>PUZZLE</h1>
+      <p class="subtitle">Slide the red block to the exit.</p>
+      <p class="summary">
+        Unblock Puzzle is a relaxing offline logic game built around clean sliding mechanics,
+        handcrafted visual polish, and 50 progressively challenging levels. Move each block
+        along its own axis, clear the path, and guide the red block out of the board.
+      </p>
+      <div class="grid">
+        <article class="card">
+          <h2>Core Features</h2>
+          <ul>
+            <li>50 single-player puzzle levels</li>
+            <li>Level select with progress and star rating</li>
+            <li>Undo, hint, restart, and next-level flow</li>
+            <li>Playable fully offline</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h2>Designed For</h2>
+          <ul>
+            <li>Quick daily puzzle sessions</li>
+            <li>Players who enjoy calm, focused problem-solving</li>
+            <li>Fans of classic unblock and sliding block games</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h2>Platform</h2>
+          <ul>
+            <li>Built with SpriteKit and Objective-C</li>
+            <li>Supports iPhone and iPad on iOS 13 or later</li>
+            <li>Portrait and landscape gameplay support</li>
+          </ul>
+        </article>
+      </div>
+      <p class="footer">
+        Privacy policy: <a href="./privacy.html">privacy.html</a>
+      </p>
+    </section>
+  </main>
+</body>
+</html>
